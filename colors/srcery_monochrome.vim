@@ -1110,13 +1110,13 @@ hi! link sassId SrceryBrightBlue
 " Shellscript: {{{
 
 call s:HL('shParenError', s:bright_white, s:bright_red)
-hi! link shCmdSubRegion SrceryWhite
-hi! link shArithRegion SrceryWhite
-hi! link shArithRegion SrceryWhite
-hi! link shQuote SrceryWhite
-hi! link shRedir SrceryMagenta
-hi! link shOption SrceryBrightYellow
-hi! link shCommandSub SrceryBrightRed
+hi! link shCmdSubRegion SrceryBrightWhite
+hi! link shArithRegion SrceryBrightWhite
+hi! link shArithRegion SrceryBrightWhite
+hi! link shQuote SrceryBrightWhite
+hi! link shRedir SrceryBrightWhite
+hi! link shOption SrceryBrightWhite
+hi! link shCommandSub SrceryBrightWhite
 
 " }}}
 " Vim: {{{
